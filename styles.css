@@ -1,0 +1,33 @@
+/* styles.css */
+:root{
+  --bg:#0b0c10; --panel:#111318; --muted:#9aa1ad; --text:#e6e8eb;
+  --primary:#7aa2ff; --bubble-user:#1b2430; --bubble-ai:#0f1a2b; --border:#1e222b;
+}
+*{box-sizing:border-box} html,body{height:100%}
+body{margin:0;background:linear-gradient(180deg,#0a0c12,#0b0c10 30%);color:var(--text);font:16px/1.4 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+.app{height:100%;max-width:920px;margin:0 auto;display:grid;grid-template-rows:auto 1fr auto}
+.topbar{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:rgba(17,19,24,.75);backdrop-filter:blur(6px);border-bottom:1px solid var(--border)}
+.brand{font-weight:700;letter-spacing:.2px}
+.controls{display:flex;gap:8px;align-items:center}
+.controls select,.ghost{
+  background:#0e1116;color:var(--text);border:1px solid var(--border);padding:8px 10px;border-radius:10px
+}
+.ghost{cursor:pointer}
+.chat{padding:18px 14px 24px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.msg{display:flex;gap:10px;align-items:flex-start}
+.msg .avatar{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#c8d0ff;background:#0f1530;flex:0 0 28px;font-size:14px;border:1px solid #1d2340}
+.msg.user .avatar{background:#18202f;color:#a6d0ff;border-color:#1c2a44}
+.bubble{max-width:75ch;padding:10px 12px;border-radius:14px;border:1px solid var(--border);white-space:pre-wrap;word-wrap:break-word}
+.msg.user .bubble{background:var(--bubble-user)} .msg.ai .bubble{background:var(--bubble-ai)}
+.composer{display:grid;grid-template-columns:1fr auto;gap:10px;padding:12px;border-top:1px solid var(--border);background:var(--panel)}
+#input{resize:none;background:#0d1016;color:var(--text);border:1px solid var(--border);border-radius:12px;padding:12px 12px;outline:none;min-height:44px;max-height:200px}
+#send{background:var(--primary);color:#0b0c10;border:none;padding:0 16px;border-radius:12px;font-weight:700;cursor:pointer}
+.hint{color:var(--muted);font-size:12px;margin-top:4px}
+.error{color:#ff8a8a}
+dialog{border:none;border-radius:12px;background:#0f1218;color:var(--text);padding:0}
+.fb-form{padding:16px 16px 12px;min-width:320px}
+.fb-form h3{margin:0 0 10px}
+.fb-form label{display:grid;gap:6px;margin-bottom:12px}
+.fb-form input, .fb-form textarea{background:#0d1016;color:var(--text);border:1px solid var(--border);border-radius:10px;padding:10px}
+.row{display:flex;align-items:center;gap:8px}
+.gap{gap:10px;justify-content:flex-end}
